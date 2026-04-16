@@ -1,0 +1,10 @@
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\Aplicacion.csproj.AssemblyReference.cache
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\LectorNFC.Form1.resources
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\Aplicacion.Properties.Resources.resources
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\Aplicacion.csproj.GenerateResource.cache
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\Aplicacion.csproj.CoreCompileInputs.cache
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\bin\Debug\Aplicacion.exe.config
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\bin\Debug\Aplicacion.exe
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\bin\Debug\Aplicacion.pdb
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\Aplicacion.exe
+C:\Users\Axel\source\repos\Aplicacion\Aplicacion\obj\Debug\Aplicacion.pdb
